@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="55%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+    <linearGradient id="rim" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#rim)" stroke-width="1.5" />
+  <!-- U -->
+  <path
+    d="M14.5 21V34.5C14.5 39.75 18.2 43.5 23.25 43.5C28.3 43.5 32 39.75 32 34.5V21"
+    stroke="#ffffff"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- S -->
+  <path
+    d="M49.5 24.4C48.4 22.1 45.9 20.8 42.9 20.8C39.2 20.8 36.6 22.8 36.6 25.8C36.6 29.1 39.5 30.4 43.4 31.3C47.5 32.2 50.2 33.7 50.2 37.3C50.2 41 47 43.5 42.6 43.5C39.1 43.5 36.4 42 35.1 39.4"
+    stroke="#ffffff"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
